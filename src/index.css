@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #FFFFFF;
+    --bg-ivory: #FAF8F2;
+    --gold-primary: #C5A04B;
+    --gold-luxury: #D4AF62;
+    --gold-light: #E9D9B2;
+    --text-dark: #242424;
+    --text-secondary: #77736B;
+    --border-gold: #E9DFC9;
+    --footer-dark: #222019;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', 'Noto Sans Telugu', sans-serif;
+    background-color: #FFFFFF;
+    color: #242424;
+  }
+}
+
+.font-serif-luxury {
+  font-family: 'Playfair Display', 'Cormorant Garamond', 'Noto Sans Telugu', serif;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', 'Playfair Display', 'Noto Sans Telugu', serif;
+}
+
+.font-telugu {
+  font-family: 'Noto Sans Telugu', 'Inter', sans-serif;
+}
+
+/* Custom subtle gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF62;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A04B;
+}
