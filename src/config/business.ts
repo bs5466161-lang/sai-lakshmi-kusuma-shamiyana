@@ -7,8 +7,8 @@ export const BUSINESS_CONFIG = {
   },
   // Editable proprietor name from a single configuration file
   proprietor: {
-    en: "Sri. G. Srinivas Kumar",
-    te: "శ్రీ జి. శ్రీనివాస్ కుమార్",
+    en: "Sri. B. Srinivas Kumar",
+    te: "శ్రీ B. శ్రీనివాస్ కుమార్",
     image: "/images/proprietor.jpg",
   },
   tagline: {
